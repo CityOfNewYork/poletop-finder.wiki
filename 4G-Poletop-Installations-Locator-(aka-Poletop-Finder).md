@@ -17,6 +17,7 @@ NYC OpenData Source Data: https://data.cityofnewyork.us/City-Government/Mobile-T
 
 ## Application Features
 
+* Display 8,000+ polesites in NYC -- on initial load, polesites will be clustered based on community district. As user zooms into a location, individual pole sites will display
 * Translation support for NYC Local Law 30 Languages
 * Filter by installation status
 * Location search via geoclient (NYC official geocoder)
