@@ -13,6 +13,8 @@ DoITT Communications/Executive
 DoITT Franchise Team publishes regular data updates to the OpenData dataset from the internal Poletop Management Application. 
 Updates to this dataset are reflected automatically in the map. 
 
+NYC OpenData Source Data: https://data.cityofnewyork.us/City-Government/Mobile-Telecommunication-Franchise-Poletop-Install/tbgj-tdd6
+
 ## Application Features
 
 * Translation support for NYC Local Law 30 Languages
