@@ -5,7 +5,7 @@
 ## Map Display/Pop-Ups/Details Panel
 1. On initial load, map displays points clustered by community board, (where more poletop locations =  larger circle). Each symbol includes the number of poletop installations clustered for that community board. 
 2. Details panel displays pole sites grouped by community board
-3. When user clicks ** in details panel or clicks cluster on map, the map automatically zooms to area of interest and map display updates to display individual poletop installation sites
+3. When user clicks "Show All Poles" in details panel or clicks a circle (aka community board cluster) on map, the map automatically zooms to area of interest and map display updates to display individual poletop installation sites
 4. No directions appear in details panel
 5. Details/Pop-Ups panels allow scrolling if content does not fit into view -- See polesites in Central Park as an example of poletop locations with "Additional Notes" that may require ability to scroll to view all content. 
 
