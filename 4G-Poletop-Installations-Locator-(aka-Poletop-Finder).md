@@ -23,3 +23,5 @@ NYC OpenData Source Data: https://data.cityofnewyork.us/City-Government/Mobile-T
 * Location search via geoclient (NYC official geocoder)
 * Screenreader functionality for sight-impaired users
 
+Palette: https://coolors.co/2e6ba4-3094d8-404040-ffcc00-f5f5f5
+
